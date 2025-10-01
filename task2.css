@@ -17,11 +17,11 @@ body {
 }
 .container {
   padding: 1rem;
-  width: 70%;
+  width: 37%;
   text-align: center;
   position: relative;
   border-radius: 2rem;
-  background-color: rgba(255, 255, 255, 0.5);
+  background-color: rgba(255, 255, 255, 0.30);
   box-shadow: 5px 5px 30px rgba(0, 0, 0, 0.405);
 }
 h1 {
@@ -51,11 +51,10 @@ h1 {
   background: #ff1e4d;
 }
 .laps {
-  /* width: 100%; */
   margin-top: 20px;
   max-height: 200px;
   overflow-y: auto;
-  width: 200px;
+  width: 300px;
   text-align: left;
 }
 .laps li {
